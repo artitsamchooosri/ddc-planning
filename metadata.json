@@ -1,0 +1,5 @@
+{
+  "name": "DDC Production Planner",
+  "description": "Professional production scheduling system featuring dynamic Gantt-style grids, capacity planning, and automated plan-vs-actual calculations.",
+  "requestFramePermissions": []
+}
